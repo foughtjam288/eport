@@ -1,0 +1,194 @@
+/*
+  style.css
+  Student Compliment Generator
+  Pastel, card-based, responsive design
+*/
+/* Updated color palette */
+/* Updated color palette */
+/* Updated color palette */
+:root {
+  --forest: #003b68;      /* Deep green */
+  --brown: hsl(180, 93%, 35%);       /* Brown accent */
+  --orange: #ffffff;      /* Orange accent */
+  --beige: #054658;       /* Light beige background */
+  --white: #000000;
+  --shadow: 0 4px 16px rgba(44, 62, 80, 0.08);
+  --radius: 18px;
+  --font-main: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background: linear-gradient(135deg, var(--beige) 60%, var(--forest) 100%);
+  min-height: 100vh;
+  color: var(--forest);
+}
+/* Header uses blue and orange */
+/* Header uses navy and magenta */
+/* Header uses forest and orange */
+.main-header {
+  background: var(--forest);
+  box-shadow: var(--shadow);
+  border-radius: 0 0 var(--radius) var(--radius);
+  padding: 1.5rem 1rem 0.5rem 1rem;
+  text-align: center;
+}
+.main-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2.2rem;
+  color: var(--orange);
+  letter-spacing: 1px;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+nav .nav-link {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius);
+  background: var(--beige);
+  color: var(--brown);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+nav .nav-link.active, nav .nav-link:hover {
+  background: var(--orange);
+  color: var(--white);
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 2rem 0 3rem 0;
+  min-height: 60vh;
+}
+/* Card uses white with blue border and orange title */
+/* Card uses navy border and magenta title */
+/* Card uses beige and brown border, orange title */
+.card {
+  background: var(--beige);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 2px solid var(--brown);
+  padding: 2rem 1.5rem;
+  margin: 1rem 0;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+.card-title {
+  font-size: 1.3rem;
+  color: var(--orange);
+  margin-bottom: 0.7rem;
+}
+/* Category buttons use yellow and orange */
+.category-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+/* Category buttons use plum and magenta */
+/* Category buttons use brown and orange */
+.category-btn {
+  background: var(--brown);
+  color: var(--beige);
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+  outline: none;
+}
+.category-btn.selected, .category-btn:hover {
+  background: var(--orange);
+  color: var(--white);
+  transform: translateY(-2px) scale(1.04);
+}
+/* Compliment box uses blue and orange */
+/* Compliment box uses plum and red */
+/* Compliment box uses brown and orange */
+.compliment-box {
+  background: var(--brown);
+  border-radius: var(--radius);
+  padding: 1.5rem 1rem;
+  margin: 1.2rem 0 0.7rem 0;
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--orange);
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.06);
+}
+/* Generator buttons use orange and red */
+.generator-btns {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+/* Generator buttons use magenta and red */
+/* Generator buttons use orange and forest */
+.generator-btn {
+  background: var(--orange);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  outline: none;
+}
+.generator-btn:hover {
+  background: var(--forest);
+  color: var(--beige);
+  transform: translateY(-2px) scale(1.04);
+}
+/* Copy feedback uses red */
+/* Copy feedback uses red */
+/* Copy feedback uses forest */
+.copy-feedback {
+  color: var(--forest);
+  font-size: 1rem;
+  margin-top: 0.3rem;
+  min-height: 1.2em;
+  transition: opacity 0.2s;
+}
+/* Tips list uses orange */
+/* Tips list uses magenta */
+/* Tips list uses brown */
+.tips-list {
+  text-align: left;
+  margin: 0.7rem 0 0 0;
+  padding-left: 1.2rem;
+  color: var(--brown);
+}
+footer {
+  text-align: center;
+  padding: 1.2rem 0 0.7rem 0;
+  color: #888;
+  font-size: 1rem;
+  background: transparent;
+}
+@media (max-width: 600px) {
+  .main-header h1 { font-size: 1.3rem; }
+  .card { padding: 1.2rem 0.7rem; }
+  .compliment-box { font-size: 1rem; }
+  nav ul { gap: 0.2rem; }
+}
